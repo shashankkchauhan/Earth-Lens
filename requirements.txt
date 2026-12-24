@@ -1,0 +1,15 @@
+# Initial dependencies for dataset inspection and metadata workflows.
+# Pin tested versions after the project environment is verified.
+numpy
+pandas
+rasterio
+tifffile
+matplotlib
+jupyter
+pyyaml
+
+# Planned ML/retrieval dependencies; install when implementing those modules.
+# torch
+# torchvision
+# transformers
+# faiss-cpu
