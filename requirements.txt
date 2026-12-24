@@ -1,14 +1,19 @@
-# Initial dependencies for dataset inspection and metadata workflows.
-# Pin tested versions after the project environment is verified.
+# Core data and geospatial processing
 numpy
 pandas
+pyarrow
 rasterio
-tifffile
 matplotlib
-jupyter
-pyyaml
 
-# Planned ML/retrieval dependencies; install when implementing those modules.
+# Remote selective dataset acquisition
+requests
+zstandard
+
+# Optional development tools
+jupyter
+pytest
+
+# Planned ML/retrieval dependencies (install when those modules are implemented)
 # torch
 # torchvision
 # transformers
