@@ -1,7 +1,6 @@
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
@@ -14,36 +13,42 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# Local environment and secrets
+# Local secrets
 .env
 .env.*
 !.env.example
 
-# Data and downloaded archives
+# Large or locally acquired data
 data/raw/
 data/interim/
 data/processed/
+data/backup/
+data/temp/
 data/external/
+data/metadata/*.parquet
 *.tar
 *.tar.zst
 *.zip
 *.7z
+*.part
 
-# Model weights and generated artifacts
+# Model weights and indexes
 models/
 checkpoints/
 weights/
+embeddings/
+vector_index/
 *.pt
 *.pth
 *.ckpt
 *.onnx
-embeddings/
-vector_index/
 
 # Local outputs and logs
 outputs/
 logs/
 *.log
+archive_header.bin
+zstd_tail.bin
 
 # Editors and operating systems
 .vscode/
